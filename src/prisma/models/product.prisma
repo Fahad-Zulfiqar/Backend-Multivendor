@@ -1,0 +1,56 @@
+model Product {
+  id            Int      @id @default(autoincrement())
+  productName   String   @db.VarChar(255)
+  description   String   @db.Text
+  brand         String   @db.TinyText
+  // price        Int
+  onSale        Boolean?
+  discount      String?  @db.VarChar(255)
+  originalPrice Int
+  salePrice     Int?
+  countInStock  Int
+  rating        Float    @default(0)
+  productsSold  Int?
+
+  shopId Int
+  shop   Shop @relation(fields: [shopId], references: [id], onDelete: Cascade)
+
+  userId Int
+  user   User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  productImages ProductImage[]
+  categories    Category[]
+  cartItems     CartItem[]
+  orderItems    OrderItem[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@map("products")
+}
+
+model Category {
+  id           Int    @id @default(autoincrement())
+  categoryName String @unique @db.VarChar(255)
+
+  products Product[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@map("categories")
+}
+
+model ProductImage {
+  id                 Int     @id @default(autoincrement())
+  productImage       String  @db.VarChar(255)
+  cloudinaryPublicId String?
+
+  productId Int
+  product   Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@map("productImages")
+}

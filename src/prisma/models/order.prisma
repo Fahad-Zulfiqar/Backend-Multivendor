@@ -1,0 +1,34 @@
+model Order {
+  id              Int         @id @default(autoincrement())
+  totalItems      Int
+  totalPrice      Float
+  shippingAddress String      @db.Text
+  shippingPhone   String      @db.VarChar(20)
+  orderStatus     OrderStatus @default(pending)
+  userId          Int
+  user            User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  orderItems      OrderItem[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@map("orders")
+}
+
+model OrderItem {
+  id              Int   @id @default(autoincrement())
+  quantity        Int   @default(1)
+  priceAtPurchase Float
+
+  orderId Int
+  order   Order @relation(fields: [orderId], references: [id], onDelete: Cascade)
+
+  productId Int
+  product   Product @relation(fields: [productId], references: [id], onDelete: Restrict)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([orderId, productId])
+  @@map("orderItems")
+}

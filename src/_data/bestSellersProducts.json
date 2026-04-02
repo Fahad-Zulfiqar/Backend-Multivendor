@@ -1,0 +1,441 @@
+[
+  {
+    "index": 15,
+    "productName": "Luna",
+
+    "image": "//zerolifestyle.co/cdn/shop/files/Luna-_5_3.webp?v=1752225993&width=1250",
+    "originalPrice": ".21,999",
+    "salePrice": ".5,499",
+    "discount": "75% OFF",
+
+    "rating": "4.89",
+
+    "productsSold": 4138,
+
+    "description": "1.39\" HD Display | Limited Stock"
+  },
+  {
+    "index": 20,
+    "productName": "Carbon",
+
+    "image": "//zerolifestyle.co/cdn/shop/files/JX98-01.webp?v=1765806286&width=1200",
+    "originalPrice": ".14,499",
+    "salePrice": ".2,999",
+    "discount": "79% OFF",
+
+    "rating": "4.90",
+
+    "productsSold": 3538,
+
+    "description": "Loud Sound | ENC"
+  },
+  {
+    "index": 24,
+    "productName": "Ignite",
+
+    "image": "//zerolifestyle.co/cdn/shop/files/ignite_green-1.webp?v=1771238701&width=953",
+    "originalPrice": ".21,499",
+    "salePrice": ".5,499",
+    "discount": "74% OFF",
+
+    "rating": "4.84",
+
+    "productsSold": 2073,
+
+    "description": "Up to 9 Days Battery | Hottest Offer 🔥"
+  },
+  {
+    "index": 1,
+    "productName": "Revoltt",
+
+    "image": "//zerolifestyle.co/cdn/shop/files/RevoltGolden01.webp?v=1736870078&width=1000",
+    "originalPrice": ".29,999",
+    "salePrice": ".9,999",
+    "discount": "67% OFF",
+
+    "rating": "4.86",
+
+    "productsSold": 870,
+
+    "description": "Pakistan's 1st | Stainless Steel"
+  },
+  {
+    "index": 9,
+    "productName": "Flair",
+
+    "image": "//zerolifestyle.co/cdn/shop/files/carbon_black.webp?v=1770373005&width=600",
+    "originalPrice": ".12,999",
+    "salePrice": ".3,799",
+    "discount": "71% OFF",
+
+    "rating": "4.90",
+
+    "productsSold": 755,
+
+    "description": "35hr Total Play Time | Premium Built"
+  },
+  {
+    "index": 23,
+    "productName": "Evo",
+
+    "image": "//zerolifestyle.co/cdn/shop/files/evo_jet-back_1.webp?v=1766048987&width=1200",
+    "originalPrice": ".13,999",
+    "salePrice": ".4,499",
+    "discount": "68% OFF",
+
+    "rating": "4.94",
+
+    "productsSold": 725,
+
+    "description": "Quad Mic | 45 Hrs Playtime"
+  },
+  {
+    "index": 11,
+    "productName": "Storm",
+
+    "image": "//zerolifestyle.co/cdn/shop/files/black_1_bdf97883-4dd7-4609-8119-aae71f0f5e9c.webp?v=1747123777&width=1200",
+    "originalPrice": ".22,999",
+    "salePrice": ".6,999",
+    "discount": "70% OFF",
+
+    "rating": "4.90",
+
+    "productsSold": 558,
+
+    "description": "70Hrs Playtime | 40mm Drivers"
+  },
+  {
+    "index": 26,
+    "productName": "Terra Fit",
+
+    "image": "//zerolifestyle.co/cdn/shop/files/1_63a2318f-ba88-46ea-bef8-c860246147d7.webp?v=1770967319&width=1597",
+    "originalPrice": ".21,999",
+    "salePrice": ".6,499",
+    "discount": "70% OFF",
+
+    "rating": "4.69",
+
+    "productsSold": 433,
+
+    "description": "Uni-body Finish | 2.5D Curved Glass"
+  },
+  {
+    "index": 12,
+    "productName": "Orbit 2",
+    "image": "//zerolifestyle.co/cdn/shop/files/Coffee_4.webp?v=1752432598&width=1200",
+    "originalPrice": ".22,999",
+    "salePrice": ".6,999",
+    "discount": "70% OFF",
+    "rating": "4.88",
+    "productsSold": 420,
+    "description": "1.38 Wide Display | 100+ Sports Mode"
+  },
+  {
+    "index": 27,
+    "productName": "Aero",
+    "image": "//zerolifestyle.co/cdn/shop/files/Aero_Hyper-Red-4.webp?v=1766759359&width=1200",
+    "originalPrice": ".14,999",
+    "salePrice": ".3,499",
+    "discount": "77% OFF",
+    "rating": "4.92",
+    "productsSold": 380,
+    "description": "Quad Mic | 30 hrs Play time"
+  },
+  {
+    "index": 5,
+    "productName": "Icon",
+    "image": "//zerolifestyle.co/cdn/shop/files/ICON-Magenta-2.webp?v=1752499934&width=2000",
+    "originalPrice": ".16,999",
+    "salePrice": ".6,499",
+    "discount": "62% OFF",
+    "rating": "4.91",
+    "productsSold": 310,
+    "description": "BT Calling | 1.38\" HD Display"
+  },
+  {
+    "index": 10,
+    "productName": "Jewel",
+    "image": "//zerolifestyle.co/cdn/shop/files/Jewel_1_57b8f293-03c2-46be-9f76-79cf4af38c09.webp?v=1744982542&width=2000",
+    "originalPrice": ".27,999",
+    "salePrice": ".11,999",
+    "discount": "57% OFF",
+    "rating": "4.91",
+    "productsSold": 298,
+    "description": "Diamond Cut Design | Female Health Tracker"
+  },
+  {
+    "index": 16,
+    "productName": "Striker",
+    "image": "//zerolifestyle.co/cdn/shop/files/02_f028c409-29ec-4027-998a-1fc1e542b4b3.webp?v=1771065090&width=1200",
+    "originalPrice": ".12,999",
+    "salePrice": ".4,549",
+    "discount": "65% OFF",
+    "rating": "4.96",
+    "productsSold": 295,
+    "description": "25 Hrs Playtime | 45 MS LOW LATENCY"
+  },
+  {
+    "index": 4,
+    "productName": "Revoltt Pro",
+    "image": "//zerolifestyle.co/cdn/shop/files/01_fdba08f1-6dfb-44a1-bfe7-462b8adc9d5b.webp?v=1734678583&width=1847",
+    "originalPrice": ".29,999",
+    "salePrice": ".11,999",
+    "discount": "60% OFF",
+    "rating": "4.89",
+    "productsSold": 280,
+    "description": "AMOLED Display | Animated Watchfaces"
+  },
+  {
+    "index": 17,
+    "productName": "Snap Zbuds",
+    "image": "//zerolifestyle.co/cdn/shop/files/Lavendar-Haze_4.webp?v=1771238203&width=1200",
+    "originalPrice": ".14,999",
+    "salePrice": ".6,999",
+    "discount": "53% OFF",
+    "rating": "4.85",
+    "productsSold": 218,
+    "description": "1st OWS Earbuds | 50 Hrs PowerPlay"
+  },
+  {
+    "index": 18,
+    "productName": "Zenith",
+    "image": "//zerolifestyle.co/cdn/shop/files/Zeinth-Chocolate-Brown_7.webp?v=1758956050&width=1200",
+    "originalPrice": ".16,999",
+    "salePrice": ".6,999",
+    "discount": "59% OFF",
+    "rating": "4.90",
+    "productsSold": 215,
+    "description": "BASS Boosted | 70 Hours Playtime"
+  },
+  {
+    "index": 22,
+    "productName": "Lunar 360",
+    "image": "//zerolifestyle.co/cdn/shop/files/lunar_Blue-Leather_1.webp?v=1764227871&width=1200",
+    "originalPrice": ".29,999",
+    "salePrice": ".13,999",
+    "discount": "53% OFF",
+    "rating": "4.99",
+    "productsSold": 198,
+    "description": "Pakistan's 1st Rotating Bezel Smartwatch"
+  },
+  {
+    "index": 6,
+    "productName": "Regal AI",
+    "image": "//zerolifestyle.co/cdn/shop/files/1_ee8ac544-ead9-49a7-84c0-9f8c4a75d15d.webp?v=1756127463&width=2000",
+    "originalPrice": ".39,999",
+    "salePrice": ".16,499",
+    "discount": "59% OFF",
+    "rating": "4.92",
+    "productsSold": 193,
+    "description": "Generative AI | Conversational AI | True Always On Display"
+  },
+  {
+    "index": 7,
+    "productName": "Robo",
+    "image": "//zerolifestyle.co/cdn/shop/files/Robo_Silver_1.webp?v=1742691968&width=600",
+    "originalPrice": ".19,999",
+    "salePrice": ".10,499",
+    "discount": "48% OFF",
+    "rating": "4.90",
+    "productsSold": 193,
+    "description": "Active Noise Cancellation | Fawad Khan Recommended"
+  },
+  {
+    "index": 25,
+    "productName": "Navigator",
+    "image": "//zerolifestyle.co/cdn/shop/files/1_d8b06a71-8b9c-4564-8344-11b83b4ca7b3.webp?v=1766048642&width=940",
+    "originalPrice": ".32,999",
+    "salePrice": ".14,999",
+    "discount": "55% OFF",
+    "rating": "4.96",
+    "productsSold": 183,
+    "description": "Built-in GPS Tracking | Heavy Duty Built"
+  },
+  {
+    "index": 8,
+    "productName": "Display",
+    "image": "//zerolifestyle.co/cdn/shop/files/brown.webp?v=1741777839&width=1500",
+    "originalPrice": ".12,999",
+    "salePrice": ".8,999",
+    "discount": "31% OFF",
+    "rating": "4.93",
+    "productsSold": 175,
+    "description": "ENC Technology | Premium Built"
+  },
+  {
+    "index": 21,
+    "productName": "Nebula",
+    "image": "//zerolifestyle.co/cdn/shop/files/Nabula_Royal-Blue_3.webp?v=1758701929&width=1200",
+    "originalPrice": ".12,999",
+    "salePrice": ".6,999",
+    "discount": "46% OFF",
+    "rating": "4.98",
+    "productsSold": 155,
+    "description": "Advanced 6 Mics | Hybrid ANC"
+  },
+  {
+    "index": 14,
+    "productName": "Legacy",
+    "image": "//zerolifestyle.co/cdn/shop/files/GoldBlack_2.webp?v=1765658265&width=1200",
+    "originalPrice": ".24,999",
+    "salePrice": ".14,999",
+    "discount": "40% OFF",
+    "rating": "4.98",
+    "productsSold": 105,
+    "description": "Refined & Robust Design | Vibrant AMOLED Display"
+  },
+  {
+    "index": 2,
+    "productName": "Infinity",
+    "image": "//zerolifestyle.co/cdn/shop/files/Infinity_slvr.webp?v=1729678902&width=730",
+    "originalPrice": ".23,499",
+    "salePrice": ".8,999",
+    "discount": "62% OFF",
+    "rating": "4.92",
+    "productsSold": 65,
+    "description": "BT Calling | Industry's Largest Screen"
+  },
+  {
+    "index": 3,
+    "productName": "Delta",
+    "image": "//zerolifestyle.co/cdn/shop/files/blackgold_3_b4feec76-b7e0-42d2-b65d-61e4358cefa8.png?v=1733741145&width=1080",
+    "originalPrice": ".29,999",
+    "salePrice": ".8,999",
+    "discount": "70% OFF",
+    "rating": "4.76",
+    "productsSold": 53,
+    "description": "AMOLED Display | Largest 2.04\" Amoled Curved Display"
+  },
+  {
+    "index": 19,
+    "productName": "Visionary",
+    "image": "//zerolifestyle.co/cdn/shop/files/Visionary_Brown-Silicone_1_c2d74742-9ad7-4ca6-b672-f9db09f28d21.webp?v=1771668726&width=4096",
+    "originalPrice": ".32,999",
+    "salePrice": ".14,999",
+    "discount": "55% OFF",
+    "rating": "4.95",
+    "productsSold": 53,
+    "description": "AMOLED | Always On Display"
+  },
+  {
+    "index": 13,
+    "productName": "Arcade Beast",
+    "image": "//zerolifestyle.co/cdn/shop/files/5_75daffcb-9c23-4151-95f6-2d9edc580204.webp?v=1771068980&width=1200",
+    "originalPrice": ".11,999",
+    "salePrice": ".4,999",
+    "discount": "58% OFF",
+    "rating": "4.93",
+    "productsSold": 38,
+    "description": "Quad Mic & ENC | 30 Hrs Playtime"
+  },
+  {
+    "index": 28,
+    "productName": "Fusion",
+    "image": "//zerolifestyle.co/cdn/shop/files/silver-black-1.webp?v=1771411034&width=1200",
+    "originalPrice": ".11,999",
+    "salePrice": ".5,499",
+    "discount": "54% OFF",
+    "rating": "4.92",
+    "productsSold": 33,
+    "description": "Metallic Finish Case | 40DB ANC"
+  },
+  {
+    "index": 29,
+    "productName": "Opal",
+    "image": "//zerolifestyle.co/cdn/shop/files/OPALBLACK01.webp?v=1769678015&width=1200",
+    "originalPrice": ".24,999",
+    "salePrice": ".8,999",
+    "discount": "64% OFF",
+    "rating": "4.91",
+    "productsSold": 0,
+    "description": "Long Battery | Low Latency"
+  },
+  {
+    "index": 1,
+    "productName": "Revoltt",
+    "image": "//zerolifestyle.co/cdn/shop/files/RevoltGolden01.webp?v=1736870078&width=1000",
+    "originalPrice": ".29,999",
+    "salePrice": ".9,999",
+    "discount": "67% OFF",
+    "rating": "4.86",
+    "productsSold": 870,
+    "description": "Pakistan's 1st | Stainless Steel"
+  },
+  {
+    "index": 9,
+    "productName": "Flair",
+    "image": "//zerolifestyle.co/cdn/shop/files/carbon_black.webp?v=1770373005&width=600",
+    "originalPrice": ".12,999",
+    "salePrice": ".3,799",
+    "discount": "71% OFF",
+    "rating": "4.90",
+    "productsSold": 755,
+    "description": "35hr Total Play Time | Premium Built"
+  },
+  {
+    "index": 23,
+    "productName": "Evo",
+    "image": "//zerolifestyle.co/cdn/shop/files/evo_jet-back_1.webp?v=1766048987&width=1200",
+    "originalPrice": ".13,999",
+    "salePrice": ".4,499",
+    "discount": "68% OFF",
+    "rating": "4.94",
+    "productsSold": 725,
+    "description": "Quad Mic | 45 Hrs Playtime"
+  },
+  {
+    "index": 11,
+    "productName": "Storm",
+    "image": "//zerolifestyle.co/cdn/shop/files/black_1_bdf97883-4dd7-4609-8119-aae71f0f5e9c.webp?v=1747123777&width=1200",
+    "originalPrice": ".22,999",
+    "salePrice": ".6,999",
+    "discount": "70% OFF",
+    "rating": "4.90",
+    "productsSold": 558,
+    "description": "70Hrs Playtime | 40mm Drivers"
+  },
+  {
+    "index": 26,
+    "productName": "Terra Fit",
+    "image": "//zerolifestyle.co/cdn/shop/files/1_63a2318f-ba88-46ea-bef8-c860246147d7.webp?v=1770967319&width=1597",
+    "originalPrice": ".21,999",
+    "salePrice": ".6,499",
+    "discount": "70% OFF",
+    "rating": "4.69",
+    "productsSold": 433,
+    "description": "Uni-body Finish | 2.5D Curved Glass"
+  },
+  {
+    "index": 15,
+    "productName": "Luna",
+    "image": "//zerolifestyle.co/cdn/shop/files/Luna-_5_3.webp?v=1752225993&width=1250",
+    "originalPrice": ".21,999",
+    "salePrice": ".5,499",
+    "discount": "75% OFF",
+    "rating": "4.89",
+    "productsSold": 4138,
+    "description": "1.39\" HD Display | Limited Stock"
+  },
+  {
+    "index": 20,
+    "productName": "Carbon",
+    "image": "//zerolifestyle.co/cdn/shop/files/JX98-01.webp?v=1765806286&width=1200",
+    "originalPrice": ".14,499",
+    "salePrice": ".2,999",
+    "discount": "79% OFF",
+    "rating": "4.90",
+    "productsSold": 3538,
+    "description": "Loud Sound | ENC"
+  },
+  {
+    "index": 24,
+    "productName": "Ignite",
+    "image": "//zerolifestyle.co/cdn/shop/files/ignite_green-1.webp?v=1771238701&width=953",
+    "originalPrice": ".21,499",
+    "salePrice": ".5,499",
+    "discount": "74% OFF",
+    "rating": "4.84",
+    "productsSold": 2073,
+    "description": "Up to 9 Days Battery | Hottest Offer 🔥"
+  }
+]

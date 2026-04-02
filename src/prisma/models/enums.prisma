@@ -1,0 +1,20 @@
+enum Role {
+  user
+  vendor
+  admin
+}
+
+// enum Categories {
+//   Computers
+//   Cameras
+//   Televisions
+//   Video_Games
+//   Phones
+//   Audio
+// }
+
+enum OrderStatus {
+  pending
+  completed
+  cancelled
+}
